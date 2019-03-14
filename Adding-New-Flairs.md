@@ -1,0 +1,3 @@
+To add a new flair, first figure out which category you want to add it to in the assets/flairs directory. For example, politicians or economists. Check the size of the images in that directory, and resize the new flair to match. Make sure it's a PNG image with a transparent background.
+
+Add the image to the directory, and compile the CSS as normal. After compilation, there will be a new image in the directory that has all the images from the directory stacked on top of each other. This acts as a spritesheet, so user flairs will display just one part of the larger image. You'll need to upload this image to the NL stylesheet, and copy the CSS over as normal, and the flair should be ready.
